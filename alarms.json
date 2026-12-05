@@ -1,0 +1,120 @@
+[
+  {
+    "id": "e8154f7a-0336-468b-b70a-fe4f46a5cf19",
+    "hour": 20,
+    "minute": 51,
+    "days": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "song": "C:/Users/vendetta/Downloads/Music/download (1).mp3",
+    "enabled": true,
+    "label": "Jika Aku Mati",
+    "snooze": false
+  },
+  {
+    "id": "b18308e9-b1c0-4ddb-8e71-6ca97a678c48",
+    "hour": 21,
+    "minute": 6,
+    "days": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "song": "C:/Users/vendetta/Downloads/Music/download.mp3",
+    "enabled": true,
+    "label": "Telah Kuberikan",
+    "snooze": false
+  },
+  {
+    "id": "0cd0fc55-d448-48d8-b930-9a17f1cc2f12",
+    "hour": 20,
+    "minute": 39,
+    "days": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "song": "C:/Users/vendetta/Downloads/Music/download (1).mp3",
+    "enabled": true,
+    "label": "Tes lagi",
+    "snooze": false
+  },
+  {
+    "id": "1bb4d404-6167-4c7e-9d66-239e4e9b3345",
+    "hour": 21,
+    "minute": 0,
+    "days": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "song": "C:/Users/vendetta/Downloads/Music/download (2).mp3",
+    "enabled": true,
+    "label": "Yank - wali",
+    "snooze": false
+  },
+  {
+    "id": "629151b3-34e6-404b-a6d5-49a8e1a3db9f",
+    "hour": 21,
+    "minute": 9,
+    "days": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "song": "C:/Users/vendetta/Downloads/Music/download (1).mp3",
+    "enabled": true,
+    "label": "Tes lagi dong",
+    "snooze": false
+  },
+  {
+    "id": "a432b6ac-78aa-446e-ac94-f723d90869ae",
+    "hour": 21,
+    "minute": 14,
+    "days": [],
+    "song": "C:/Users/vendetta/Downloads/Music/download (1).mp3",
+    "enabled": true,
+    "label": "Tunda 5 mnt — Tes lagi dong",
+    "snooze": true
+  },
+  {
+    "id": "431840f7-2476-4cdc-8d56-b70abe76da74",
+    "hour": 8,
+    "minute": 0,
+    "days": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "song": "C:/Users/vendetta/Downloads/Music/download (2).mp3",
+    "enabled": true,
+    "label": "Awal aja ya",
+    "snooze": false
+  }
+]

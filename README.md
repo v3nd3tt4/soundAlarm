@@ -28,8 +28,8 @@ Aplikasi alarm desktop bergaya modern (dark UI) berbasis Python, [CustomTkinter]
 ## 🚀 Instalasi
 
 ```bash
-git clone https://github.com/<username>/<nama-repo>.git
-cd <nama-repo>
+https://github.com/v3nd3tt4/soundAlarm.git
+cd soundAlarm
 pip install -r requirements.txt
 python alarm_app.py
 ```

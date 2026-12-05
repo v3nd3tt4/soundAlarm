@@ -8,8 +8,27 @@ import pygame
 import time
 import uuid
 
+import sys
+
+def resource_path(name):
+    base = getattr(sys, "_MEIPASS", os.path.dirname(os.path.abspath(__file__)))
+    return os.path.join(base, name)
+
+def set_window_icon(win):
+    # CustomTkinter menimpa icon-nya sendiri sekitar 200 ms setelah jendela dibuat,
+    # jadi icon harus dipasang sesudahnya.
+    def _apply():
+        try:
+            win.iconbitmap(resource_path("icon.ico"))
+        except Exception:
+            pass
+    win.after(300, _apply)
+
 # ---------- Konfigurasi ----------
-BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+if getattr(sys, "frozen", False):
+    BASE_DIR = os.path.dirname(sys.executable)   # folder tempat .exe berada
+else:
+    BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 ALARM_FILE = os.path.join(BASE_DIR, "alarms.json")
 DAYS = ["Sen", "Sel", "Rab", "Kam", "Jum", "Sab", "Min"]
 DAYS_FULL = ["Senin", "Selasa", "Rabu", "Kamis", "Jumat", "Sabtu", "Minggu"]
